@@ -59,6 +59,7 @@ GitHub – Project Documentation
 //Figma Design
 
 View Figma Design
+
 https://www.figma.com/design/y0KjyA63g81Xdk9jmCLLMK/Greeks-for-Greeks-UI-UX-redesign?node-id=0-1&t=CfPJZcSDUKuCol9a-1
 
 //Project Information
